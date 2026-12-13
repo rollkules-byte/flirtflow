@@ -12,7 +12,7 @@
   header { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
   nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
   .logo { font-size: 1.6rem; font-weight: 800; color: #ff4d6d; display: flex; align-items: center; gap: 8px; }
-  .logo img { height: 40px; }
+  .logo img { height: 40px; border-radius: 8px; }
   .nav-links { display: flex; gap: 25px; list-style: none; }
   .nav-links a { text-decoration: none; color: #2d2a32; font-weight: 600; }
   .cta-btn { background: #ff4d6d; color: white; padding: 12px 24px; border-radius: 50px; text-decoration: none; font-weight: 700; transition: 0.2s; }
@@ -29,7 +29,7 @@
   .subtitle { text-align: center; font-size: 1.15rem; color: #666; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto; }
   .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
   .feature-card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); text-align: center; }
-  .feature-card img { width: 80px; margin-bottom: 15px; }
+  .feature-card img { width: 80px; height: 80px; object-fit: cover; border-radius: 12px; margin-bottom: 15px; }
   .feature-card h3 { margin-bottom: 10px; }
   .modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
   .module { background: white; padding: 25px; border-radius: 16px; border-left: 5px solid #ff4d6d; }
@@ -70,7 +70,7 @@
   <div class="container">
     <nav>
       <div class="logo">
-        <img src="imagine_images/0f897dd1-09be-43f9-8aea-84d72d9d3dc8.jpg" alt="FlirtFlow logo">
+        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="FlirtFlow logo">
         FlirtFlow
       </div>
       <ul class="nav-links">
@@ -93,7 +93,7 @@
       <a href="#phrases" class="secondary-btn">Try free phrases</a>
     </div>
   </div>
-  <img src="imagine_images/1e9f3d77-9b95-4043-9922-b270092b7404.jpg" alt="Couple on a date learning English">
+  <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Couple on a date learning English">
 </section>
 
 <section id="why">
@@ -102,17 +102,17 @@
     <p class="subtitle">We get the cultural differences. Direct but warm. We teach phrases that feel natural for you — and sound charming in English.</p>
     <div class="features">
       <div class="feature-card">
-        <img src="imagine_images/e422d03a-a685-41a3-b5b9-cd994e414d3e.jpg" alt="Speech bubble">
+        <img src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Speech bubble">
         <h3>Real Dating Phrases</h3>
         <p>Not “How do you do?” — actual messages and lines people use on dates and apps.</p>
       </div>
       <div class="feature-card">
-        <img src="imagine_images/ce70c67e-6352-4824-bf43-58f188990160.jpg" alt="Chat on phone">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Chat on phone">
         <h3>Practice Conversations</h3>
         <p>Example chats you can copy. From first message to “when can I see you again?”</p>
       </div>
       <div class="feature-card">
-        <img src="imagine_images/8dc3b72d-83e5-4ce0-b930-d8f943fafd7c.jpg" alt="Confident woman">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Confident woman">
         <h3>Confidence First</h3>
         <p>Short lessons. Clear Ukrainian explanations. So you feel ready, not overwhelmed.</p>
       </div>
@@ -199,7 +199,7 @@
     <h2>People are already using it</h2>
     <div class="testimonials">
       <div class="testimonial">
-        <img src="imagine_images/8dc3b72d-83e5-4ce0-b930-d8f943fafd7c.jpg" alt="Olena">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Olena">
         <p>“I finally sent a first message that actually got a reply. And the coffee date went really well. Simple and practical.”</p>
         <strong>— Olena, Kyiv</strong>
       </div>
@@ -235,7 +235,6 @@
 </div>
 
 <script>
-  // Phrase cards toggle
   document.querySelectorAll('.phrase-card').forEach(card => {
     card.addEventListener('click', () => {
       card.classList.toggle('open');
@@ -258,7 +257,6 @@
       alert('Please enter a valid email.');
     }
   }
-  // Close modal on outside click
   document.getElementById('buyModal').addEventListener('click', function(e) {
     if (e.target === this) closeModal();
   });
